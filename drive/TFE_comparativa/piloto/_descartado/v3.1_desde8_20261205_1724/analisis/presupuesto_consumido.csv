@@ -1,0 +1,12 @@
+etapa,horas,uc_estimadas
+1_subconjuntos,0.0,0.0
+2_corpus,0.02,0.02
+3_indices,0.01,0.01
+4_sinteticos,1.03,1.75
+4b_datasets_ft,0.02,0.03
+5_qlora_frames_s13,1.73,2.96
+5_qlora_hotpotqa_s13,0.46,0.78
+6_inferencia,0.79,1.35
+7_latencia,1.65,2.83
+8_juez,0.36,0.62
+9_analisis,0.01,0.0

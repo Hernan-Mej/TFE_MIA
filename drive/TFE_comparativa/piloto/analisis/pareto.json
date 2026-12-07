@@ -1,0 +1,22 @@
+{
+  "hotpotqa": {
+    "no_dominadas": [
+      "FT",
+      "RAG"
+    ],
+    "dominadas": [
+      "B0",
+      "FC"
+    ]
+  },
+  "frames": {
+    "no_dominadas": [
+      "B0",
+      "FT",
+      "RAG"
+    ],
+    "dominadas": [
+      "FC"
+    ]
+  }
+}

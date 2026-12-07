@@ -1,0 +1,64 @@
+{
+  "tabla": [
+    {
+      "index": "1-2 datos y corpus (CPU)",
+      "horas_L4": 0.17,
+      "uc_L4": 0.3
+    },
+    {
+      "index": "3 \u00edndice",
+      "horas_L4": 0.1,
+      "uc_L4": 0.2
+    },
+    {
+      "index": "4 sint\u00e9ticos",
+      "horas_L4": 8.42,
+      "uc_L4": 14.4
+    },
+    {
+      "index": "5 QLoRA HotpotQA (3 semillas)",
+      "horas_L4": 6.15,
+      "uc_L4": 10.5
+    },
+    {
+      "index": "5 QLoRA FRAMES (3 semillas)",
+      "horas_L4": 18.38,
+      "uc_L4": 31.4
+    },
+    {
+      "index": "6 inferencia",
+      "horas_L4": 7.12,
+      "uc_L4": 12.2
+    },
+    {
+      "index": "7 latencia",
+      "horas_L4": 3.31,
+      "uc_L4": 5.7
+    },
+    {
+      "index": "8 juez",
+      "horas_L4": 7.17,
+      "uc_L4": 12.3
+    },
+    {
+      "index": "sobrecoste de sesiones (15 %)",
+      "horas_L4": 7.62,
+      "uc_L4": 13.0
+    }
+  ],
+  "total_horas_L4": 58.440000000000005,
+  "total_uc_L4": 100.0,
+  "variante_A100_uc": 109.51141582593422,
+  "criterios": {
+    "kappa fidelidad \u2265 0,6": false,
+    "kappa exactitud FRAMES \u2265 0,6": true,
+    "formato JSON v\u00e1lido \u2265 95 %": true,
+    "FC busca en \u2265 80 % de preguntas": true,
+    "presupuesto L4 \u2264 disponible": true
+  },
+  "n_articulos_frames_completo": 1237,
+  "tok_por_s": {
+    "frames": 665.1091853990285,
+    "hotpotqa": 656.9695311587171
+  }
+}

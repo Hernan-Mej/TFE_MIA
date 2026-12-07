@@ -1,0 +1,16 @@
+{"etapa": "1_subconjuntos", "gpu": "L4", "horas": 0.0055, "uc_estimadas": 0.009, "fin": "2026-12-05T19:06:02"}
+{"etapa": "2_corpus", "gpu": "L4", "horas": 0.2455, "uc_estimadas": 0.42, "fin": "2026-12-05T19:20:46"}
+{"etapa": "3_indices", "gpu": "L4", "horas": 0.0334, "uc_estimadas": 0.057, "fin": "2026-12-05T19:22:53"}
+{"etapa": "4_sinteticos", "gpu": "L4", "horas": 2.635, "uc_estimadas": 4.506, "fin": "2026-12-05T22:15:18"}
+{"etapa": "4b_datasets_ft", "gpu": "L4", "horas": 0.0141, "uc_estimadas": 0.024, "fin": "2026-12-05T22:16:09"}
+{"etapa": "5_qlora_hotpotqa_s13", "gpu": "L4", "horas": 2.0236, "uc_estimadas": 3.46, "fin": "2026-12-06T00:17:34"}
+{"etapa": "5_qlora_hotpotqa_s42", "gpu": "L4", "horas": 2.0209, "uc_estimadas": 3.456, "fin": "2026-12-06T02:18:49"}
+{"etapa": "5_qlora_hotpotqa_s2026", "gpu": "L4", "horas": 2.0237, "uc_estimadas": 3.461, "fin": "2026-12-06T04:20:15"}
+{"etapa": "5_qlora_frames_s13", "gpu": "L4", "horas": 3.7601, "uc_estimadas": 6.43, "fin": "2026-12-06T16:23:24"}
+{"etapa": "5_qlora_frames_s42", "gpu": "L4", "horas": 6.4169, "uc_estimadas": 10.973, "fin": "2026-12-06T22:48:26"}
+{"etapa": "5_qlora_frames_s2026", "gpu": "L4", "horas": 6.3989, "uc_estimadas": 10.942, "fin": "2026-12-07T05:12:22"}
+{"etapa": "6_inferencia", "gpu": "L4", "horas": 2.7462, "uc_estimadas": 4.696, "fin": "2026-12-07T08:30:02"}
+{"etapa": "7_latencia", "gpu": "L4", "horas": 1.4741, "uc_estimadas": 2.521, "fin": "2026-12-07T09:58:29"}
+{"etapa": "8_juez", "gpu": "L4", "horas": 2.9277, "uc_estimadas": 5.006, "fin": "2026-12-07T14:56:08"}
+{"etapa": "9_analisis", "gpu": "CPU", "horas": 0.0041, "uc_estimadas": 0.0, "fin": "2026-12-07T15:13:52"}
+{"etapa": "9_analisis", "gpu": "CPU", "horas": 0.0065, "uc_estimadas": 0.001, "fin": "2026-12-07T15:41:15"}

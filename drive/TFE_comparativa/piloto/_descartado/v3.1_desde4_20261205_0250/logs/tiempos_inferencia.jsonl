@@ -1,0 +1,15 @@
+{"config": "B0", "rep": 0, "n": 100, "gpu": "L4", "segundos": 45.98633998399998}
+{"config": "B0", "rep": 1, "n": 100, "gpu": "L4", "segundos": 36.72578313000008}
+{"config": "B0", "rep": 2, "n": 100, "gpu": "L4", "segundos": 43.491041408}
+{"config": "RAG", "rep": 0, "n": 100, "gpu": "L4", "segundos": 77.12908079399995}
+{"config": "RAG", "rep": 1, "n": 100, "gpu": "L4", "segundos": 76.956312078}
+{"config": "RAG", "rep": 2, "n": 100, "gpu": "L4", "segundos": 78.21898582299991}
+{"config": "FT", "rep": 0, "n": 100, "gpu": "L4", "segundos": 22.77018239699987}
+{"config": "FT", "rep": 1, "n": 100, "gpu": "L4", "segundos": 21.354218945000184}
+{"config": "FT", "rep": 2, "n": 100, "gpu": "L4", "segundos": 21.483508475999997}
+{"config": "FC", "rep": 0, "n": 100, "gpu": "L4", "segundos": 158.10604078699998}
+{"config": "FC", "rep": 1, "n": 100, "gpu": "L4", "segundos": 157.4664992390001}
+{"config": "FC", "rep": 2, "n": 100, "gpu": "L4", "segundos": 156.26898121600016}
+{"config": "OR", "rep": 0, "n": 100, "gpu": "L4", "segundos": 68.318150048}
+{"config": "OR", "rep": 1, "n": 100, "gpu": "L4", "segundos": 66.63679700599982}
+{"config": "OR", "rep": 2, "n": 100, "gpu": "L4", "segundos": 66.427547474}

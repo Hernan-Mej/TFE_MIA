@@ -1,0 +1,2 @@
+{"adaptador": "ft_hotpotqa_s13", "bench": "hotpotqa", "semilla": 13, "gpu": "L4", "horas": 0.20495031310452355, "reanudado": false, "ejemplos": 1998, "tokens_epoca": 242363, "tok_por_s": 656.9695311587171, "vram_max_gb": 8.533662208}
+{"adaptador": "ft_frames_s13", "bench": "frames", "semilla": 13, "gpu": "L4", "horas": 0.8072935167948405, "reanudado": false, "ejemplos": 6188, "tokens_epoca": 966489, "tok_por_s": 665.1091853990285, "vram_max_gb": 11.67977984}
